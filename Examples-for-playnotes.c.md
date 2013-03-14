@@ -11,3 +11,7 @@ To try these examples, just use the entire string as the command line parameters
 ### Unnamed...sounds like a retro ringtone of some kind
 
     ++cegecege-fa+c-afa+c-agb+d-gb+dg-b+cccc 0.05
+
+### European siren ;-)
+
+    +ecececec 0.6
