@@ -7,3 +7,7 @@ To try these examples, just use the entire string as the command line parameters
 
 ### Rick Astley - Never Gonna Give You Up ("Rickroll")
     cdfda..a..g.....cdecg..g..f..ed.cdfdf...g.e..dc...c.g...f.......cdfda..a..g.....cdec+c-...e.f..ed.cdfdf...g.e..dc...c.g.f.f 0.125
+
+### Unnamed...sounds like a retro ringtone of some kind
+
+    ++cegecege-fa+c-afa+c-agb+d-gb+dg-b+cccc 0.05
