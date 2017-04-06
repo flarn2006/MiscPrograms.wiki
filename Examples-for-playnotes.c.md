@@ -10,7 +10,7 @@ To try these examples, just use the entire string as the command line parameters
 
 ### Unnamed...sounds like a retro ringtone of some kind
 
-    ++cegecege-faCafaCagbDgb+dg-b+cccc 0.05
+    ++cegecege-faCafaCagbDgbDGbCCCCC 0.05
 
 ### European siren
 
