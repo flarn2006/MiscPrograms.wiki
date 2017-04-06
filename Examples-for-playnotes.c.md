@@ -5,7 +5,7 @@ To try these examples, just use the entire string as the command line parameters
 ### _The Elder Scrolls V: Skyrim_ theme song
     fef...fef...feg.f.e.d...dcd...dcd...cde.f.c.d...fef.f.fga.a.aCg.g.fed...dcd...dcd...cde.f.c.d 0.15
 
-### Surprise
+### Surprise ;)
     cdfda..a..g.....cdecg..g..f..ed.cdfdf...g.e..dc...c.g...f.......cdfda..a..g.....cdecC...e.f..ed.cdfdf...g.e..dc...c.g.f.f 0.125
 
 ### Unnamed...sounds like a retro ringtone of some kind
