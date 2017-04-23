@@ -16,6 +16,10 @@ To try these examples, just use the entire string as the command line parameters
 
     ECECECEC 0.6
 
-### Theme from *The Flintstones* (a.k.a. 7 GRAND DAD)
+### Meet the Flintstones (a.k.a. GRAND DAD)
 
     g.c..C.ag.c..g.feefgc.d.e.......g.c..C.ag.c..g.feefgc.d.c.......b.e..C.bbaaba...a.d..b.aaggag...g.c..C.ag.c..g.feefgc.d..efgc.d..efgC.D.C 0.2
+
+### Route 1 - Pokémon Red/Blue/Yellow
+
+    CDE.E.E.CDE.E.E.CDE.E.F..ED.....bCD.D.D.bCD.D.D.bCD.D.EDDEC...E.CDE.E.E.CDE.E.E.CDE.E.F..ED.....bCD.F.E.D.C.b.a.C.A...D..FE.....+efg.g.e.c.C.b.a.C.g.e.c..ed.....efg.g.e.g.C.b.a..fg.C.b.D.C...c. 0.12
