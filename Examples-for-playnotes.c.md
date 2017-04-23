@@ -15,3 +15,7 @@ To try these examples, just use the entire string as the command line parameters
 ### European siren
 
     ECECECEC 0.6
+
+### Theme from *The Flintstones* (a.k.a. 7 GRAND DAD)
+
+    g.c..C.ag.c..g.feefgc.d.e.......g.c..C.ag.c..g.feefgc.d.c.......b.e..C.bbaaba...a.d..b.aaggag...g.c..C.ag.c..g.feefgc.d..efgc.d..efgC.D.C 0.2
